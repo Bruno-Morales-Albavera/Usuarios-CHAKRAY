@@ -1,0 +1,37 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\pokeb\\OneDrive\\Escritorio\\Bruno Morales Albavera\\usuarios\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{DB32AA2B-CFE9-4A72-A6A0-46B295809C89}|Elementos de la soluci\u00F3n{DB32AA2B-CFE9-4A72-A6A0-46B295809C89}|C:\\Users\\pokeb\\OneDrive\\Escritorio\\Bruno Morales Albavera\\usuarios\\Dockerfile||{8B382828-6202-11D1-8870-0000F87579D2}",
+      "RelativeMoniker": "D:0:0:{DB32AA2B-CFE9-4A72-A6A0-46B295809C89}|Elementos de la soluci\u00F3n{DB32AA2B-CFE9-4A72-A6A0-46B295809C89}|solutionrelative:Dockerfile||{8B382828-6202-11D1-8870-0000F87579D2}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 0,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "Dockerfile",
+              "DocumentMoniker": "C:\\Users\\pokeb\\OneDrive\\Escritorio\\Bruno Morales Albavera\\usuarios\\Dockerfile",
+              "RelativeDocumentMoniker": "Dockerfile",
+              "ToolTip": "C:\\Users\\pokeb\\OneDrive\\Escritorio\\Bruno Morales Albavera\\usuarios\\Dockerfile",
+              "RelativeToolTip": "Dockerfile",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA4AAAAjAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001001|",
+              "WhenOpened": "2026-03-23T02:14:18.255Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

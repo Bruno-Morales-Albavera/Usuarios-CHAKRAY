@@ -1,0 +1,10 @@
+<Solution>
+  <Folder Name="/Elementos de la solución/">
+    <File Path="Dockerfile" />
+  </Folder>
+  <Project Path="BL/BL.csproj" />
+  <Project Path="DL/DL.csproj" />
+  <Project Path="ML/ML.csproj" />
+  <Project Path="PL_API/PL_API.csproj" />
+  <Project Path="Tests/Tests.csproj" />
+</Solution>

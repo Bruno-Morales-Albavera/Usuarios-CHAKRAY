@@ -1,6 +1,7 @@
 ﻿using Microsoft.AspNetCore.Identity.Data;
 using Microsoft.AspNetCore.Mvc;
 using ML;
+using DL;
 
 namespace PL_API.Controllers
 {
@@ -17,7 +18,7 @@ namespace PL_API.Controllers
         [HttpPost("/login")]
         public IActionResult Login([FromBody] LoginRequestDTO dto)
         {
-            ML.Result resultLogin = BL.Usuario.Login(dto.RFC, dto.Password);
+            ML.Result resultLogin = BL.Auth.Login(dto.RFC, dto.Password);
 
             if (!resultLogin.Correct)
                 return Unauthorized(new { mensaje = resultLogin.ErrorMessage });

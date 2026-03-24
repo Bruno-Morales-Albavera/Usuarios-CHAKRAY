@@ -1,8 +1,8 @@
 {
   "version": 2,
-  "dgSpecHash": "FbGHsvIqVEU=",
+  "dgSpecHash": "dk/8N5bLaCw=",
   "success": true,
-  "projectFilePath": "C:\\Users\\pokeb\\OneDrive\\Escritorio\\Bruno Morales Albavera\\usuarios\\PL_API\\PL_API.csproj",
+  "projectFilePath": "C:\\Users\\pokeb\\OneDrive\\Escritorio\\Bruno Morales Albavera\\usuarios\\PL_API\\SL_API.csproj",
   "expectedPackageFiles": [
     "C:\\Users\\pokeb\\.nuget\\packages\\microsoft.aspnetcore.authentication.jwtbearer\\8.0.0\\microsoft.aspnetcore.authentication.jwtbearer.8.0.0.nupkg.sha512",
     "C:\\Users\\pokeb\\.nuget\\packages\\microsoft.extensions.apidescription.server\\6.0.5\\microsoft.extensions.apidescription.server.6.0.5.nupkg.sha512",

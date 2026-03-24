@@ -817,11 +817,11 @@
   "project": {
     "version": "1.0.0",
     "restore": {
-      "projectUniqueName": "C:\\Users\\pokeb\\OneDrive\\Escritorio\\Bruno Morales Albavera\\usuarios\\PL_API\\PL_API.csproj",
-      "projectName": "PL_API",
-      "projectPath": "C:\\Users\\pokeb\\OneDrive\\Escritorio\\Bruno Morales Albavera\\usuarios\\PL_API\\PL_API.csproj",
+      "projectUniqueName": "C:\\Users\\pokeb\\OneDrive\\Escritorio\\Bruno Morales Albavera\\usuarios\\PL_API\\SL_API.csproj",
+      "projectName": "SL_API",
+      "projectPath": "C:\\Users\\pokeb\\OneDrive\\Escritorio\\Bruno Morales Albavera\\usuarios\\PL_API\\SL_API.csproj",
       "packagesPath": "C:\\Users\\pokeb\\.nuget\\packages\\",
-      "outputPath": "C:\\Users\\pokeb\\OneDrive\\Escritorio\\Bruno Morales Albavera\\Usuarios\\PL_API\\obj\\",
+      "outputPath": "C:\\Users\\pokeb\\OneDrive\\Escritorio\\Bruno Morales Albavera\\usuarios\\PL_API\\obj\\",
       "projectStyle": "PackageReference",
       "fallbackFolders": [
         "C:\\Program Files (x86)\\Microsoft Visual Studio\\Shared\\NuGetPackages"

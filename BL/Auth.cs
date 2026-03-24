@@ -51,5 +51,42 @@ namespace BL
 
             return result;
         }
+
+        public static ML.Result Login(string rfc, string password)
+        {
+            ML.Result result = new ML.Result();
+
+            try
+            {
+                ML.Usuario? usuario = Usuario.ObtenerPorRFC(rfc);
+
+                if (usuario == null)
+                {
+                    result.Correct = false;
+                    result.ErrorMessage = "Credenciales inválidas";
+                    return result;
+                }
+
+                string passwordEncriptada = Usuario.Encriptar(password);
+
+                if (passwordEncriptada != usuario.Password)
+                {
+                    result.Correct = false;
+                    result.ErrorMessage = "Credenciales inválidas";
+                    return result;
+                }
+
+                result.Object = Usuario.QuitarPassword(usuario);
+                result.Correct = true;
+            }
+            catch (Exception ex)
+            {
+                result.Correct = false;
+                result.ErrorMessage = ex.Message;
+                result.Ex = ex;
+            }
+
+            return result;
+        }        
     }
 }

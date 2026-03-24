@@ -5,6 +5,6 @@
   <Project Path="BL/BL.csproj" />
   <Project Path="DL/DL.csproj" />
   <Project Path="ML/ML.csproj" />
-  <Project Path="PL_API/PL_API.csproj" />
+  <Project Path="PL_API/SL_API.csproj" />
   <Project Path="Tests/Tests.csproj" />
 </Solution>

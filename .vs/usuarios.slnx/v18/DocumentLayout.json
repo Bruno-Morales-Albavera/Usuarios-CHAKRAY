@@ -3,8 +3,28 @@
   "WorkspaceRootPath": "C:\\Users\\pokeb\\OneDrive\\Escritorio\\Bruno Morales Albavera\\usuarios\\",
   "Documents": [
     {
-      "AbsoluteMoniker": "D:0:0:{DB32AA2B-CFE9-4A72-A6A0-46B295809C89}|Elementos de la soluci\u00F3n{DB32AA2B-CFE9-4A72-A6A0-46B295809C89}|C:\\Users\\pokeb\\OneDrive\\Escritorio\\Bruno Morales Albavera\\usuarios\\Dockerfile||{8B382828-6202-11D1-8870-0000F87579D2}",
-      "RelativeMoniker": "D:0:0:{DB32AA2B-CFE9-4A72-A6A0-46B295809C89}|Elementos de la soluci\u00F3n{DB32AA2B-CFE9-4A72-A6A0-46B295809C89}|solutionrelative:Dockerfile||{8B382828-6202-11D1-8870-0000F87579D2}"
+      "AbsoluteMoniker": "D:0:0:{9CF47860-2CEA-F379-09D8-9AEF27965D12}|Tests\\Tests.csproj|c:\\users\\pokeb\\onedrive\\escritorio\\bruno morales albavera\\usuarios\\tests\\usuariotests.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{9CF47860-2CEA-F379-09D8-9AEF27965D12}|Tests\\Tests.csproj|solutionrelative:tests\\usuariotests.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{9372134D-1611-7D77-0539-DBBD897F17B7}|BL\\BL.csproj|c:\\users\\pokeb\\onedrive\\escritorio\\bruno morales albavera\\usuarios\\bl\\auth.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{9372134D-1611-7D77-0539-DBBD897F17B7}|BL\\BL.csproj|solutionrelative:bl\\auth.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{DB30D588-DA3F-46BA-7D89-852F717B4DA3}|DL\\DL.csproj|c:\\users\\pokeb\\onedrive\\escritorio\\bruno morales albavera\\usuarios\\dl\\usuariorepositorio.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{DB30D588-DA3F-46BA-7D89-852F717B4DA3}|DL\\DL.csproj|solutionrelative:dl\\usuariorepositorio.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{4910AF09-F130-1F04-8D9F-28CFF3D14A76}|PL_API\\PL_API.csproj|c:\\users\\pokeb\\onedrive\\escritorio\\bruno morales albavera\\usuarios\\pl_api\\controllers\\authcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{4910AF09-F130-1F04-8D9F-28CFF3D14A76}|PL_API\\PL_API.csproj|solutionrelative:pl_api\\controllers\\authcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{4910AF09-F130-1F04-8D9F-28CFF3D14A76}|PL_API\\SL_API.csproj|c:\\users\\pokeb\\onedrive\\escritorio\\bruno morales albavera\\usuarios\\pl_api\\sl_api.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|",
+      "RelativeMoniker": "D:0:0:{4910AF09-F130-1F04-8D9F-28CFF3D14A76}|PL_API\\SL_API.csproj|solutionrelative:pl_api\\sl_api.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{9372134D-1611-7D77-0539-DBBD897F17B7}|BL\\BL.csproj|c:\\users\\pokeb\\onedrive\\escritorio\\bruno morales albavera\\usuarios\\bl\\usuario.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{9372134D-1611-7D77-0539-DBBD897F17B7}|BL\\BL.csproj|solutionrelative:bl\\usuario.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     }
   ],
   "DocumentGroupContainers": [
@@ -14,19 +34,85 @@
       "DocumentGroups": [
         {
           "DockedWidth": 200,
-          "SelectedChildIndex": 0,
+          "SelectedChildIndex": 3,
           "Children": [
             {
               "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "Usuario.cs",
+              "DocumentMoniker": "C:\\Users\\pokeb\\OneDrive\\Escritorio\\Bruno Morales Albavera\\usuarios\\BL\\Usuario.cs",
+              "RelativeDocumentMoniker": "BL\\Usuario.cs",
+              "ToolTip": "C:\\Users\\pokeb\\OneDrive\\Escritorio\\Bruno Morales Albavera\\usuarios\\BL\\Usuario.cs",
+              "RelativeToolTip": "BL\\Usuario.cs",
+              "ViewState": "AgIAACAAAAAAAAAAAAAcwMcAAAAJAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-23T23:59:47.59Z",
+              "IsPinned": true,
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "UsuarioRepositorio.cs",
+              "DocumentMoniker": "C:\\Users\\pokeb\\OneDrive\\Escritorio\\Bruno Morales Albavera\\usuarios\\DL\\UsuarioRepositorio.cs",
+              "RelativeDocumentMoniker": "DL\\UsuarioRepositorio.cs",
+              "ToolTip": "C:\\Users\\pokeb\\OneDrive\\Escritorio\\Bruno Morales Albavera\\usuarios\\DL\\UsuarioRepositorio.cs",
+              "RelativeToolTip": "DL\\UsuarioRepositorio.cs",
+              "ViewState": "AgIAAA0AAAAAAAAAAAAgwBkAAAAyAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-24T00:41:04.17Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "SL_API",
+              "DocumentMoniker": "C:\\Users\\pokeb\\OneDrive\\Escritorio\\Bruno Morales Albavera\\usuarios\\PL_API\\SL_API.csproj",
+              "RelativeDocumentMoniker": "PL_API\\SL_API.csproj",
+              "ToolTip": "C:\\Users\\pokeb\\OneDrive\\Escritorio\\Bruno Morales Albavera\\usuarios\\PL_API\\SL_API.csproj",
+              "RelativeToolTip": "PL_API\\SL_API.csproj",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000758|",
+              "WhenOpened": "2026-03-24T00:37:24.748Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
               "DocumentIndex": 0,
-              "Title": "Dockerfile",
-              "DocumentMoniker": "C:\\Users\\pokeb\\OneDrive\\Escritorio\\Bruno Morales Albavera\\usuarios\\Dockerfile",
-              "RelativeDocumentMoniker": "Dockerfile",
-              "ToolTip": "C:\\Users\\pokeb\\OneDrive\\Escritorio\\Bruno Morales Albavera\\usuarios\\Dockerfile",
-              "RelativeToolTip": "Dockerfile",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA4AAAAjAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001001|",
-              "WhenOpened": "2026-03-23T02:14:18.255Z",
+              "Title": "UsuarioTests.cs",
+              "DocumentMoniker": "C:\\Users\\pokeb\\OneDrive\\Escritorio\\Bruno Morales Albavera\\usuarios\\Tests\\UsuarioTests.cs",
+              "RelativeDocumentMoniker": "Tests\\UsuarioTests.cs",
+              "ToolTip": "C:\\Users\\pokeb\\OneDrive\\Escritorio\\Bruno Morales Albavera\\usuarios\\Tests\\UsuarioTests.cs",
+              "RelativeToolTip": "Tests\\UsuarioTests.cs",
+              "ViewState": "AgIAAMAAAAAAAAAAAAAAAL0AAAAIAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-24T00:36:20.47Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "AuthController.cs",
+              "DocumentMoniker": "C:\\Users\\pokeb\\OneDrive\\Escritorio\\Bruno Morales Albavera\\usuarios\\PL_API\\Controllers\\AuthController.cs",
+              "RelativeDocumentMoniker": "PL_API\\Controllers\\AuthController.cs",
+              "ToolTip": "C:\\Users\\pokeb\\OneDrive\\Escritorio\\Bruno Morales Albavera\\usuarios\\PL_API\\Controllers\\AuthController.cs",
+              "RelativeToolTip": "PL_API\\Controllers\\AuthController.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAUAAAALAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-24T00:36:15.026Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "Auth.cs",
+              "DocumentMoniker": "C:\\Users\\pokeb\\OneDrive\\Escritorio\\Bruno Morales Albavera\\usuarios\\BL\\Auth.cs",
+              "RelativeDocumentMoniker": "BL\\Auth.cs",
+              "ToolTip": "C:\\Users\\pokeb\\OneDrive\\Escritorio\\Bruno Morales Albavera\\usuarios\\BL\\Auth.cs",
+              "RelativeToolTip": "BL\\Auth.cs",
+              "ViewState": "AgIAAEkAAAAAAAAAAAAtwFkAAAAJAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-24T00:34:10.702Z",
               "EditorCaption": ""
             }
           ]

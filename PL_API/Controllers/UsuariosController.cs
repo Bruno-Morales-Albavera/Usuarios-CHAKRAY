@@ -1,4 +1,5 @@
-﻿using Microsoft.AspNetCore.Mvc;
+﻿using DL;
+using Microsoft.AspNetCore.Mvc;
 using ML;
 
 namespace PL_API.Controllers
@@ -31,8 +32,8 @@ namespace PL_API.Controllers
             return CreatedAtAction(nameof(ObtenerTodos), new { }, result.Object);
         }
 
-        [HttpPatch("{id:int}")]
-        public IActionResult Actualizar(int id, [FromBody] UsuarioPatchRequestDTO dto)
+        [HttpPatch("{id:guid}")]
+        public IActionResult Actualizar(Guid id, [FromBody] UsuarioPatchRequestDTO dto)
         {
             ML.Result result = BL.Usuario.Update(id, dto);
 
@@ -45,8 +46,8 @@ namespace PL_API.Controllers
             return Ok(result.Object);
         }
 
-        [HttpDelete("{id:int}")]
-        public IActionResult Eliminar(int id)
+        [HttpDelete("{id:guid}")]
+        public IActionResult Eliminar(Guid id)
         {
             ML.Result result = BL.Usuario.Delete(id);
 

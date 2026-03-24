@@ -9,7 +9,7 @@
     "Parameters": [
       {
         "Name": "dto",
-        "Type": "ML.LoginRequestDTO",
+        "Type": "DL.LoginRequestDTO",
         "IsRequired": true
       }
     ],
@@ -46,7 +46,7 @@
     "Parameters": [
       {
         "Name": "dto",
-        "Type": "ML.UsuarioRequestDTO",
+        "Type": "DL.UsuarioRequestDTO",
         "IsRequired": true
       }
     ],
@@ -62,12 +62,12 @@
     "Parameters": [
       {
         "Name": "id",
-        "Type": "System.Int32",
+        "Type": "System.Guid",
         "IsRequired": true
       },
       {
         "Name": "dto",
-        "Type": "ML.UsuarioPatchRequestDTO",
+        "Type": "DL.UsuarioPatchRequestDTO",
         "IsRequired": true
       }
     ],
@@ -83,31 +83,10 @@
     "Parameters": [
       {
         "Name": "id",
-        "Type": "System.Int32",
+        "Type": "System.Guid",
         "IsRequired": true
       }
     ],
     "ReturnTypes": []
-  },
-  {
-    "ContainingType": "PL_API.Controllers.WeatherForecastController",
-    "Method": "Get",
-    "RelativePath": "WeatherForecast",
-    "HttpMethod": "GET",
-    "IsController": true,
-    "Order": 0,
-    "Parameters": [],
-    "ReturnTypes": [
-      {
-        "Type": "System.Collections.Generic.IEnumerable\u00601[[PL_API.WeatherForecast, PL_API, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null]]",
-        "MediaTypes": [
-          "text/plain",
-          "application/json",
-          "text/json"
-        ],
-        "StatusCode": 200
-      }
-    ],
-    "EndpointName": "GetWeatherForecast"
   }
 ]

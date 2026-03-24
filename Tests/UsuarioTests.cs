@@ -1,4 +1,5 @@
 using ML;
+using DL;
 
 namespace Tests
 {
@@ -147,12 +148,13 @@ namespace Tests
         [Fact]
         public void Actualizar_IdInexistente_RegresaError()
         {
+            Guid idUsuario = Guid.NewGuid();
             UsuarioPatchRequestDTO dto = new UsuarioPatchRequestDTO
             {
                 Nombre = "no existe"
             };
 
-            ML.Result result = BL.Usuario.Update(9999, dto);
+            ML.Result result = BL.Usuario.Update(idUsuario, dto);
 
             Assert.False(result.Correct);
             Assert.Contains("no encontrado", result.ErrorMessage);
@@ -176,7 +178,8 @@ namespace Tests
         [Fact]
         public void Eliminar_IdInexistente_RegresaError()
         {
-            ML.Result result = BL.Usuario.Delete(9999);
+            Guid idUsuario = Guid.NewGuid();
+            ML.Result result = BL.Usuario.Delete(idUsuario);
 
             Assert.False(result.Correct);
             Assert.Contains("no encontrado", result.ErrorMessage);
@@ -185,9 +188,7 @@ namespace Tests
         [Fact]
         public void Login_CredencialesValidas_RegresaUsuario()
         {
-            ML.Result result = BL.Usuario.Login(
-                "AARR990101XXX",
-                "7c4a8d09ca3762af61e59520943dc26494f8941b");
+            ML.Result result = BL.Auth.Login("AARR990101XXX","pass@word1");
 
             Assert.True(result.Correct);
             Assert.NotNull(result.Object);
@@ -200,7 +201,7 @@ namespace Tests
         [Fact]
         public void Login_PasswordIncorrecta_RegresaError()
         {
-            ML.Result result = BL.Usuario.Login("AARR990101XXX", "passwordincorrecta");
+            ML.Result result = BL.Auth.Login("AARR990101XXX", "passwordincorrecta");
 
             Assert.False(result.Correct);
             Assert.Contains("inválidas", result.ErrorMessage);
@@ -209,7 +210,7 @@ namespace Tests
         [Fact]
         public void Login_RFCInexistente_RegresaError()
         {
-            ML.Result result = BL.Usuario.Login("XXXX999999ZZZ", "cualquierpassword");
+            ML.Result result = BL.Auth.Login("XXXX999999ZZZ", "cualquierpassword");
 
             Assert.False(result.Correct);
             Assert.Contains("inválidas", result.ErrorMessage);

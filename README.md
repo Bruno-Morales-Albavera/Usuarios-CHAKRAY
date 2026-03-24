@@ -33,7 +33,7 @@ POST / Usuarios
   "email": "user4@mail.com",
   "nombre": "user4",
   "telefono": "+52 5512345678",
-  "password": "mipassword123",
+  "password": "pass@word1",
   "rfc": "DDRR990404WWW",
   "direcciones": [
     {
@@ -47,7 +47,7 @@ POST / Usuarios
 POST / login
 {
   "rfc": "AARR990101XXX",
-  "password": "7c4a8d09ca3762af61e59520943dc26494f8941b"
+  "password": "pass@word1"
 }
 
 PATCH/Usuarios/{id}

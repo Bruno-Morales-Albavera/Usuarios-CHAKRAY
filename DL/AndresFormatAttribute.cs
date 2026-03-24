@@ -18,7 +18,7 @@ namespace DL
         protected override ValidationResult? IsValid(
             object? value, ValidationContext contexto)
         {
-            string telefono = value as string;
+            string? telefono = value as string;
 
             if (string.IsNullOrEmpty(telefono))
                 return PermitirNulo

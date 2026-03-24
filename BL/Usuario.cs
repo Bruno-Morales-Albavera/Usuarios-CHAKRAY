@@ -7,32 +7,23 @@ namespace BL
 {
     public class Usuario
     {
-
-        public static List<ML.Usuario> ObtenerTodos() =>
-            DL.UsuarioRepositorio.Usuarios.ToList();
-
-        public static ML.Usuario? ObtenerPorId(Guid id) =>
-            DL.UsuarioRepositorio.Usuarios.FirstOrDefault(u => u.IdUsuario == id);
-
-        public static ML.Usuario? ObtenerPorRFC(string rfc) =>
-            DL.UsuarioRepositorio.Usuarios.FirstOrDefault(u => u.RFC == rfc);
-
-        public static bool ExisteRFC(string rfc) =>
-            DL.UsuarioRepositorio.Usuarios.Any(u => u.RFC == rfc);
-
-        public static bool ExisteRFC(string rfc, Guid excluirId) =>
-            DL.UsuarioRepositorio.Usuarios.Any(u => u.RFC == rfc && u.IdUsuario != excluirId);     
-
-        public static void Agregar(ML.Usuario usuario) =>
-            DL.UsuarioRepositorio.Usuarios.Add(usuario);
-
-        public static void Eliminar(ML.Usuario usuario) =>
-            DL.UsuarioRepositorio.Usuarios.Remove(usuario);
         public static string Encriptar(string texto) =>
-            ML.Encriptacion.Encriptar(texto);
+            Encriptacion.Encriptar(texto);
 
         public static string Desencriptar(string textoCifrado) =>
-            ML.Encriptacion.Desencriptar(textoCifrado);
+            Encriptacion.Desencriptar(textoCifrado);
+
+        internal static ML.Usuario QuitarPassword(ML.Usuario u) => new()
+        {
+            IdUsuario = u.IdUsuario,
+            Email = u.Email,
+            Nombre = u.Nombre,
+            Telefono = u.Telefono,
+            Password = null,
+            RFC = u.RFC,
+            FechaCreacion = u.FechaCreacion,
+            Direcciones = u.Direcciones
+        };
 
         public static ML.Result GetAll(string? ordenarPor, string? filtro)
         {
@@ -40,7 +31,7 @@ namespace BL
 
             try
             {
-                List<ML.Usuario> usuarios = ObtenerTodos();
+                List<ML.Usuario> usuarios = DL.UsuarioRepositorio.Usuarios.ToList();
 
                 if (!string.IsNullOrWhiteSpace(filtro))
                 {
@@ -79,13 +70,13 @@ namespace BL
             return result;
         }
 
-        public static ML.Result Add(UsuarioRequestDTO dto)
+        public static ML.Result Add(UsuarioRequestDTO usuarioRequestdto)
         {
             ML.Result result = new ML.Result();
 
             try
             {
-                if (ExisteRFC(dto.RFC))
+                if (DL.UsuarioRepositorio.Usuarios.Any(u => u.RFC == usuarioRequestdto.RFC))
                 {
                     result.Correct = false;
                     result.ErrorMessage = "El RFC ya existe";
@@ -97,15 +88,15 @@ namespace BL
                 ML.Usuario usuario = new ML.Usuario
                 {
                     IdUsuario = Guid.NewGuid(),
-                    Email = dto.Email,
-                    Nombre = dto.Nombre,
-                    Telefono = dto.Telefono,
-                    Password = Encriptar(dto.Password),
-                    RFC = dto.RFC,
+                    Email = usuarioRequestdto.Email,
+                    Nombre = usuarioRequestdto.Nombre,
+                    Telefono = usuarioRequestdto.Telefono,
+                    Password = Encriptar(usuarioRequestdto.Password),
+                    RFC = usuarioRequestdto.RFC,
                     FechaCreacion = TimeZoneInfo
                                        .ConvertTimeFromUtc(DateTime.UtcNow, zonaHoraria)
                                        .ToString("dd-MM-yyyy HH:mm"),
-                    Direcciones = dto.Direcciones.Select((d, i) => new ML.Direccion
+                    Direcciones = usuarioRequestdto.Direcciones.Select((d, i) => new ML.Direccion
                     {
                         IdDireccion = i + 1,
                         Nombre = d.Nombre,
@@ -114,7 +105,7 @@ namespace BL
                     }).ToList()
                 };
 
-                Agregar(usuario);
+                DL.UsuarioRepositorio.Usuarios.Add(usuario);
 
                 result.Object = QuitarPassword(usuario);
                 result.Correct = true;
@@ -129,13 +120,14 @@ namespace BL
             return result;
         }
 
-        public static ML.Result Update(Guid idUsuario, UsuarioPatchRequestDTO dto)
+        public static ML.Result Update(Guid idUsuario, UsuarioPatchRequestDTO usuarioPatchdto)
         {
             ML.Result result = new ML.Result();
 
             try
             {
-                ML.Usuario? usuario = ObtenerPorId(idUsuario);
+                ML.Usuario? usuario = DL.UsuarioRepositorio.Usuarios
+                                        .FirstOrDefault(u => u.IdUsuario == idUsuario);
 
                 if (usuario == null)
                 {
@@ -144,18 +136,19 @@ namespace BL
                     return result;
                 }
 
-                if (dto.RFC != null && ExisteRFC(dto.RFC, idUsuario))
+                if (usuarioPatchdto.RFC != null && DL.UsuarioRepositorio.Usuarios
+                                         .Any(u => u.RFC == usuarioPatchdto.RFC && u.IdUsuario != idUsuario))
                 {
                     result.Correct = false;
                     result.ErrorMessage = "El RFC ya existe";
                     return result;
                 }
 
-                if (dto.Email != null) usuario.Email = dto.Email;
-                if (dto.Nombre != null) usuario.Nombre = dto.Nombre;
-                if (dto.Telefono != null) usuario.Telefono = dto.Telefono;
-                if (dto.RFC != null) usuario.RFC = dto.RFC;
-                if (dto.Password != null) usuario.Password = Encriptar(dto.Password);
+                if (usuarioPatchdto.Email != null) usuario.Email = usuarioPatchdto.Email;
+                if (usuarioPatchdto.Nombre != null) usuario.Nombre = usuarioPatchdto.Nombre;
+                if (usuarioPatchdto.Telefono != null) usuario.Telefono = usuarioPatchdto.Telefono;
+                if (usuarioPatchdto.RFC != null) usuario.RFC = usuarioPatchdto.RFC;
+                if (usuarioPatchdto.Password != null) usuario.Password = Encriptar(usuarioPatchdto.Password);
 
                 result.Object = QuitarPassword(usuario);
                 result.Correct = true;
@@ -176,7 +169,8 @@ namespace BL
 
             try
             {
-                ML.Usuario? usuario = ObtenerPorId(idUsuario);
+                ML.Usuario? usuario = DL.UsuarioRepositorio.Usuarios
+                                        .FirstOrDefault(u => u.IdUsuario == idUsuario);
 
                 if (usuario == null)
                 {
@@ -185,7 +179,7 @@ namespace BL
                     return result;
                 }
 
-                Eliminar(usuario);
+                DL.UsuarioRepositorio.Usuarios.Remove(usuario);
 
                 result.Correct = true;
             }
@@ -197,9 +191,7 @@ namespace BL
             }
 
             return result;
-        }              
-
-        // Helpres
+        }
         private static ML.Result AplicarFiltro(List<ML.Usuario> usuarios, string filtro)
         {
             ML.Result result = new ML.Result();
@@ -283,16 +275,5 @@ namespace BL
             return result;
         }
 
-        internal static ML.Usuario QuitarPassword(ML.Usuario u) => new()
-        {
-            IdUsuario = u.IdUsuario,
-            Email = u.Email,
-            Nombre = u.Nombre,
-            Telefono = u.Telefono,
-            Password = null,
-            RFC = u.RFC,
-            FechaCreacion = u.FechaCreacion,
-            Direcciones = u.Direcciones
-        };
     }
 }

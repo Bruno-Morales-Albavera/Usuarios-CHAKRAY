@@ -58,7 +58,8 @@ namespace BL
 
             try
             {
-                ML.Usuario? usuario = Usuario.ObtenerPorRFC(rfc);
+                ML.Usuario? usuario = DL.UsuarioRepositorio.Usuarios
+                                .FirstOrDefault(u => u.RFC == rfc);
 
                 if (usuario == null)
                 {

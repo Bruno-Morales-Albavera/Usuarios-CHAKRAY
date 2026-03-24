@@ -10,9 +10,9 @@ namespace DL
     public class LoginRequestDTO
     {
         [Required(ErrorMessage = "El RFC es requerido")]
-        public string RFC { get; set; } = string.Empty;
+        public string? RFC { get; set; }
 
         [Required(ErrorMessage = "La contraseña es requerida")]
-        public string Password { get; set; } = string.Empty;
+        public string? Password { get; set; }
     }
 }

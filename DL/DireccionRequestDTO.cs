@@ -10,12 +10,12 @@ namespace DL
     public class DireccionRequestDTO
     {
         [Required(ErrorMessage = "El nombre es requerido")]
-        public string Nombre { get; set; } = string.Empty;
+        public string? Nombre { get; set; } 
 
         [Required(ErrorMessage = "La calle es requerida")]
-        public string Calle { get; set; } = string.Empty;
+        public string? Calle { get; set; }
 
         [Required(ErrorMessage = "El código de país es requerido")]
-        public string CodigoPais { get; set; } = string.Empty;
+        public string? CodigoPais { get; set; }
     }
 }
